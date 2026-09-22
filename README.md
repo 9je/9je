@@ -33,7 +33,7 @@ tools for communities i love. infrastructure i actually use.
 <td width="50%">
 
 **[gc-bridge](https://github.com/9je/gc-bridge)** `rust`
-> local webhook server for parsing gamecube adapter input in browser — pipe your GCC into anything
+> local webhook server for parsing gamecube adapter input in browser, pipe your GCC into anything
 
 </td>
 <td width="50%">
@@ -47,7 +47,7 @@ tools for communities i love. infrastructure i actually use.
 <td width="50%">
 
 **[project-clippi](https://github.com/9je/project-clippi)** `typescript`
-> automation framework for Melee — detect an event, execute an action
+> automation framework for Melee, detect an event, execute an action
 
 </td>
 <td width="50%">
@@ -61,7 +61,7 @@ tools for communities i love. infrastructure i actually use.
 <td width="50%">
 
 **[meleehud](https://github.com/9je/meleehud)** `rescript`
-> Melee themed TF2 HUD — worlds colliding
+> Melee themed TF2 HUD, worlds colliding
 
 </td>
 <td width="50%">
@@ -86,7 +86,7 @@ tools for communities i love. infrastructure i actually use.
 <td width="50%">
 
 **greed** `python` 🔒
-> Torn market sniper — buys cheap items before others notice
+> Torn market sniper that buys cheap items before anyone else notices
 
 </td>
 </tr>
@@ -113,13 +113,13 @@ tools for communities i love. infrastructure i actually use.
 <td width="50%">
 
 **[monitor](https://github.com/9je/monitor)** `rust`
-> GUI monitor manager for Pop!_OS — set primary display, identify monitors
+> GUI monitor manager for Pop!_OS, set primary display, identify monitors
 
 </td>
 <td width="50%">
 
 **splitracer** `kotlin` 🔒
-> speedrun your favorite drives — Android Auto live-splits with GPS auto-splitting
+> speedrun your favorite drives, Android Auto live-splits with GPS auto-splitting
 
 </td>
 </tr>
@@ -133,7 +133,7 @@ tools for communities i love. infrastructure i actually use.
 <td width="50%">
 
 **boxes** `typescript` 🔒
-> Dots & Boxes companion game — Phaser 4 / TS / Capacitor
+> Dots & Boxes companion game, Phaser 4 / TS / Capacitor
 
 </td>
 </tr>
